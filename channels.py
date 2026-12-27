@@ -2,11 +2,6 @@ import numpy as np
 
 
 def bsc_channel(p):
-    """
-    Binary Symmetric Channel (BSC).
-
-    p — вероятность инверсии передаваемого бита.
-    """
     if not 0 <= p <= 1:
         raise ValueError("p должно находиться в диапазоне [0, 1]")
 
